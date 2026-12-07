@@ -1,0 +1,9 @@
+<resources>
+<string name="app_name">projekt3</string>
+<string-array name="texts">
+    <item>Pierwszy napis na ekranie</item>
+    <item>Drugi napis w aplikacji</item>
+    <item>Trzeci napis testowy</item>
+    <item>Czwarty napis na koniec</item>
+</string-array>
+</resources>
